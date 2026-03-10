@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sign In</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="box">
+                <h2>Form Sign In</h2>
+                <hr>
+                <label>Username</label>
+
+                <input type="text" id="username" placeholder="Masukkan Username">
+                <label>Password</label>
+                
+                <input type="password" id="password" placeholder="Masukkan Password">
+                <p id="error" class="error"></p>
+                <hr>
+                <button id="signin">Sign In</button>
+        </div>
+
+       
+        <script>
+            var btn=document.getElementById("signin");
+            btn.addEventListener("click", function(){
+                var user=document.getElementById("username").value;
+                var pass=document.getElementById("password").value;
+                var error=document.getElementById("error");
+                if(user==""|| pass==""){
+                    error.innerHTML="Username dan Password Tidak Boleh Kosong";}
+                    else{
+                        window.location.href="https://www.instagram.com/ldh_sky/?hl=en";
+                    }
+            });
+        </script>
+
+    </body>
+</html>
